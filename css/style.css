@@ -1,5 +1,17 @@
 header {
-    background-color: darkslategray;
+display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
     h1 {
         color: white
     }
@@ -14,7 +26,23 @@ header {
         text-decoration: none;
         margin-right: 20px;
     }
-    display: flex;
-    align-items: center;
-    gap: 30px;
+
 }
+
+body {
+    margin: 0;
+    p {
+        color: white
+    }
+}
+
+.home-page main {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../assets/images/Black_hole.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+    padding: 120px 40px 40px 40px;
+    }
