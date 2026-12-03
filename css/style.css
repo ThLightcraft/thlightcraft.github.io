@@ -36,13 +36,26 @@ body {
     }
 }
 
+main {
+    min-height: 100vh;
+    padding: 120px 40px 40px 40px;
+    box-sizing: border-box;
+    background-color: #101010;
+    color: white;
+}
+
+.about-page main {
+    background-color: #181818;
+}
+
+.projects-page main {
+    background-color: #262626;
+}
+
 .home-page main {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url("../assets/images/Black_hole.png");
     background-size: cover;
     background-position: center;
-    min-height: 100vh;
-    color: white;
-    padding: 120px 40px 40px 40px;
     }
