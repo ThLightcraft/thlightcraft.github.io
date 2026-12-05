@@ -59,3 +59,35 @@ main {
     background-size: cover;
     background-position: center;
     }
+
+
+
+
+
+
+@media (max-width: 600px) {
+    header {
+        justify-content: space-between;
+        padding: 10px 16px;
+    }
+
+    header nav {
+        display: flex;
+        gap: 16px;
+    }
+
+    header a {
+        font-size: 18px;
+        margin-right: 0;
+    }
+
+    header svg {
+        width: 44px;
+    }
+
+    .home-page main {
+        background-position: 75% center;
+        background-attachment: scroll;
+        padding: 100px 20px 20px 20px;
+    }
+}
