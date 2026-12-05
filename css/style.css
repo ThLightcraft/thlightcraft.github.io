@@ -30,11 +30,16 @@ header {
 
 }
 
+html {
+    background-color: #101010;
+}
+
 body {
     margin: 0;
     p {
         color: white
     }
+    background-color: #101010;
 }
 
 main {
