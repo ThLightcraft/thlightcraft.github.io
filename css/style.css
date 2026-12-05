@@ -60,11 +60,11 @@ main {
 
 .home-page main {
     background-color: transparent;
-    position: relative;
     z-index: 1;
+    position: relative;
 }
 
-.home-page main::before {
+.home-page::before {
     content: "";
     position: fixed;
     inset: 0;
@@ -105,7 +105,7 @@ main {
         background-attachment: scroll;
         padding: 100px 20px 20px 20px;
     }
-    .home-page main::before {
+    .home-page::before {
         background-position: 75% center;
     }
 }
