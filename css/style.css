@@ -16,6 +16,7 @@ header {
     h1 {
         color: white
     }
+
     h2 {
         color: white
     }
@@ -36,9 +37,11 @@ html {
 
 body {
     margin: 0;
+
     p {
         color: white
     }
+
     background-color: #101010;
 }
 
@@ -71,21 +74,17 @@ main {
     color: white;
 }
 
-.about-page main {
-    background-color: #181818;
-}
-
+.home-page main,
+.about-page main,
 .projects-page main {
-    background-color: #262626;
-}
-
-.home-page main {
     background-color: transparent;
     z-index: 1;
     position: relative;
 }
 
-.home-page::before {
+.home-page::before,
+.about-page::before,
+.projects-page::before {
     content: "";
     position: fixed;
     top: 0;
@@ -96,11 +95,26 @@ main {
     pointer-events: none;
     inset: 0;
     z-index: 0;
+    background-size: cover;
+    background-position: center;
+}
+
+.home-page::before {
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url("../assets/images/Black_hole.png");
-    background-size: cover;
-    background-position: center;
+}
+
+.about-page::before {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../assets/images/Magnetar.png");
+}
+
+.projects-page::before {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../assets/images/Projects_bg.png");
 }
 
 
@@ -127,16 +141,22 @@ main {
         width: 44px;
     }
 
-    .home-page main {
+    .home-page main,
+    .about-page main,
+    .projects-page main {
         background-position: 75% center;
         background-attachment: scroll;
         padding: 100px 20px 20px 20px;
     }
-    .home-page::before {
+
+    .home-page::before,
+    .about-page::before,
+    .projects-page::before {
         background-position: 75% center;
     }
+
     .hero-grid>* {
         grid-column: 1 / -1;
-          grid-row: auto;
+        grid-row: auto;
     }
 }
